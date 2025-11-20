@@ -1,0 +1,10 @@
+{% extends 'voluntarios/base.html' %}
+{% block contenido %}
+  <h2>Eliminar voluntario</h2>
+  <p>¿Seguro que quieres eliminar a <strong>{{ voluntario.nombre }}</strong>?</p>
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit">Sí, eliminar</button>
+    <a href="{% url 'lista_voluntarios' %}">Cancelar</a>
+  </form>
+{% endblock %}

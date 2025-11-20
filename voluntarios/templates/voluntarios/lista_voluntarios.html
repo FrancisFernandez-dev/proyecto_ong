@@ -1,0 +1,16 @@
+{% extends 'voluntarios/base.html' %}
+{% block contenido %}
+  <h2>Voluntarios</h2>
+  <a href="{% url 'crear_voluntario' %}">Crear voluntario</a>
+  <ul>
+    {% for v in voluntarios %}
+      <li>
+        {{ v.nombre }} - {{ v.email }}
+        <a href="{% url 'editar_voluntario' v.id %}">editar</a>
+        <a href="{% url 'eliminar_voluntario' v.id %}">eliminar</a>
+      </li>
+    {% empty %}
+      <li>No hay voluntarios.</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

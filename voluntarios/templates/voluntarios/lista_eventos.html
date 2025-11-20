@@ -1,0 +1,17 @@
+{% extends 'voluntarios/base.html' %}
+{% block contenido %}
+<h2>Eventos</h2>
+
+<a href="/eventos/crear/">Crear Evento</a>
+
+<ul>
+    {% for e in eventos %}
+        <li>
+            {{ e.titulo }} ({{ e.fecha }})
+            <a href="/eventos/editar/{{ e.id }}/">Editar</a>
+            <a href="/eventos/eliminar/{{ e.id }}/">Eliminar</a>
+        </li>
+    {% endfor %}
+</ul>
+
+{% endblock %}

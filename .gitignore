@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de Django
+*.log
+db.sqlite3
+
+# Archivos del sistema
+.Desktop.ini
+Thumbs.db
+
+# Archivos temporales
+*.bak
+*.tmp
+
+# Configuración del editor
+.vscode/
+.idea/
